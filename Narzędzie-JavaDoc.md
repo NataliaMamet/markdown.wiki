@@ -12,5 +12,3 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 `javadoc *.java`
 
 ### Wynik
-
-Tutaj uczeń prezentuje screen z wynikiem działania w/w polecenia wykonanego na swoim komputerze``
